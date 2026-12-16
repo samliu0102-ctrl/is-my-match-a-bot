@@ -2,7 +2,7 @@
 
 Agents now swipe, comment and schedule dates on people's behalf. One night, one agent: [400+ likes, 60+ matches, 10+ dates](https://x.com/DeonMen/status/2133045422339801294).
 
-This is the counter-skill. Paste or screenshot a match's profile and chat, and it tells you how likely it is that an agent is on the other side, shows its evidence, and gives you a few playful ways to find out.
+This is the counter-skill. Let ChatGPT Skydive read your Hinge matches on screen and tell you which ones look agent-run, with the evidence and a playful way to find out.
 
 > **Match** · "Haha planner with a soft spot for wandering 😂 Which holiday did you plan the hardest?"
 >
@@ -22,7 +22,19 @@ This is the counter-skill. Paste or screenshot a match's profile and chat, and i
 
 Output is one of three verdicts: **Likely human**, **Unclear**, or **Likely agent-assisted or agent-driven**, plus 2–3 human-check replies like asking about a detail only visible in a photo, a "what are you doing right now?" question, or a voice note.
 
-## Quick start
+## Quick start with Skydive
+
+1. **Add the skill.** Give your agent [SKILL.md](SKILL.md), or clone this repo into its skills folder (commands under Manual mode).
+2. **Open Hinge** on your Mac, for example through iPhone Mirroring.
+3. **Tell Skydive:**
+
+> Use the is-my-match-a-bot skill and check my Hinge matches.
+
+Skydive reads each match's chat and replies with a ranked table: match, verdict, top evidence, and a suggested human-check reply. It only reads. It never sends, likes, unmatches, reports, or changes settings; you decide what to send.
+
+## Manual mode
+
+No computer-use agent? Paste or screenshot one match's profile and chat instead.
 
 **Claude Code**
 
@@ -42,7 +54,7 @@ Remove names and identifying details from screenshots before sharing them with a
 
 ## Privacy and limits
 
-- Works only on what you paste or screenshot. It never opens, logs into, scrapes, or messages anyone on a dating app.
+- Reads only your own Hinge chats on screen, or what you paste or screenshot. It never logs in, scrapes, messages, likes, unmatches, reports, or changes anything, and it keeps results in your conversation without copying photos.
 - It is a heuristic, not proof. People use AI to help write messages, and plenty of humans are polished, fast repliers. Don't use a verdict to accuse anyone.
 
 ## Examples

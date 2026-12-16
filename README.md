@@ -27,13 +27,13 @@ Output is one of three verdicts: **Likely human**, **Unclear**, or **Likely agen
 **Claude Code**
 
 ```sh
-git clone https://github.com/<your-username>/is-my-match-a-bot.git ~/.claude/skills/is-my-match-a-bot
+git clone https://github.com/samliu0102-ctrl/is-my-match-a-bot.git ~/.claude/skills/is-my-match-a-bot
 ```
 
 **Codex**
 
 ```sh
-git clone https://github.com/<your-username>/is-my-match-a-bot.git ~/.agents/skills/is-my-match-a-bot
+git clone https://github.com/samliu0102-ctrl/is-my-match-a-bot.git ~/.agents/skills/is-my-match-a-bot
 ```
 
 Start a new chat, call `/is-my-match-a-bot` (Claude Code) or `$is-my-match-a-bot` (Codex), and paste the chat or attach screenshots. In ChatGPT, upload [SKILL.md](SKILL.md) with your screenshots and ask "is my match a bot?"

@@ -1,21 +1,33 @@
 ---
 name: is-my-match-a-bot
-description: Check whether dating-app matches (Hinge, etc.) might be run by an AI computer-use agent. A computer-use agent (ChatGPT Skydive, Claude computer use, Codex) can read the user's own Hinge chats on screen, read-only, and return a ranked summary; or the user pastes or screenshots a profile and chat. Gives an explainable likelihood with evidence and playful human-check replies. Never sends, likes, unmatches, reports, or changes anything.
+description: Check whether dating-app matches (Hinge, etc.) might be run by an AI computer-use agent. In the ChatGPT desktop app or Codex, the skill can read the user's own Hinge chats on screen, read-only, while computer use or Skydive operates the screen, and return a ranked summary; or the user pastes or screenshots a profile and chat. Gives an explainable likelihood with evidence and playful human-check replies. Never sends, likes, unmatches, reports, or changes anything.
 ---
 
 # Is my match a bot?
 
-A counter-skill for dating apps where computer-use agents now swipe, comment and schedule dates on someone's behalf. Either a computer-use agent reads the user's own Hinge chats on screen, or the user shares a match's profile and chat thread; you estimate how likely it is that an agent is writing or sending the other side's messages, explain why, and suggest a few friendly ways to find out.
+A counter-skill for dating apps where computer-use agents now swipe, comment and schedule dates on someone's behalf. Either an assistant with computer use or Skydive reads the user's own Hinge chats on screen, or the user shares a match's profile and chat thread; you estimate how likely it is that an agent is writing or sending the other side's messages, explain why, and suggest a few friendly ways to find out.
 
 This is a heuristic, not proof. Plenty of humans write polished, prompt-specific openers, reply fast, or ask someone out quickly. Say so in every result.
 
 ## Two ways to run it
 
-### Mode 1 (primary): Run it with a computer-use agent (ChatGPT Skydive, Claude computer use, Codex)
+### Mode 1 (primary): On-screen check with the ChatGPT desktop app or Codex
 
-Example prompt the user can say or type:
+This skill follows the open agent skills standard. Standalone skills work in the ChatGPT desktop app (Skills in the sidebar, invoke with `@skill-name`) and in Codex (`$skill-name`). Skydive's own settings are Custom instructions and mouse speed; its docs don't describe loading skills. So:
 
-> Use the is-my-match-a-bot skill and check my Hinge matches.
+**Option A: ChatGPT desktop app or Codex (loads this skill).** Add the skill, open Hinge on screen, turn on computer use or Skydive, and ask:
+
+> @is-my-match-a-bot check my Hinge matches
+
+In Codex, use `$is-my-match-a-bot check my Hinge matches`.
+
+**Option B: Skydive only (no skills).** Paste the block in [skydive-custom-instructions.txt](skydive-custom-instructions.txt) into Settings → Integrations → Skydive → Custom instructions, open Hinge, and say or type:
+
+> Check my Hinge matches.
+
+Skydive needs the ChatGPT desktop app for Mac and a Pro plan.
+
+In both options, follow the steps below.
 
 What the agent does:
 

@@ -2,7 +2,7 @@
 
 ```
 Verdict: Likely agent-assisted or agent-driven
-Score: 11 (signals 12 − human signals 1)
+Score: 11 (signals 11 − human signals 0)
 
 What points that way
 - Prompt-locked opener: "Where does getting lost for two hours go on the spreadsheet?" reuses "spreadsheet" and adds a playful hypothetical, the same shape as the hinge-skill example.
